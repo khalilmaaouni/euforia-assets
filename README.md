@@ -19,6 +19,8 @@ https://raw.githubusercontent.com/khalilmaaouni/euforia-assets/main/<folder>/<fi
 - `heroes/euforia-hard-harder-dec18-2026-email-header.jpg`: 1344x752 landscape email header, HARD & HARDER (EUFORIA rave, 18 December 2026).
 - `heroes/euforia-hard-harder-dec18-2026-email-header-v3.jpg`: same header with HARD & HARDER as the top line.
 - `icons/euforia-uuu7-pixel-dec18-2026.png`: 360x360 pixel art of resident UUU7 for the 18 December 2026 email.
+- `icons/euforia-uuu7-kiss-dec18-2026.png`: 768x768 pixel art of resident UUU7 blowing a kiss to the crowd, 18 December 2026 follow up email.
+- `vouchers/euforia-door-voucher-dec18-2026.jpg`: 1050x600 door voucher, 1,500 yen off the door price, HARD & HARDER, 18 December 2026.
 
 ## Rules
 
