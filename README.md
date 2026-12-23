@@ -19,6 +19,8 @@ https://raw.githubusercontent.com/khalilmaaouni/euforia-assets/main/<folder>/<fi
 - `heroes/euforia-hard-harder-dec18-2026-email-header.jpg`: 1344x752 landscape email header, HARD & HARDER (EUFORIA rave, 18 December 2026).
 - `heroes/euforia-hard-harder-dec18-2026-email-header-v3.jpg`: same header with HARD & HARDER as the top line.
 - `icons/euforia-uuu7-pixel-dec18-2026.png`: 360x360 pixel art of resident UUU7 for the 18 December 2026 email.
+- `heroes/euforia-x-bunker-xmas-dec25-2026-email-header.jpg`: 1120x466 email header, EUFORIA x BUNKER title block of the line up flyer (XMAS RAVE FESTIVAL, ZEROTOKYO, 25 December 2026).
+- `heroes/euforia-x-bunker-xmas-dec25-2026-lineup.jpg`: 1040x789 line up block of the same flyer, five floors, 25 December 2026.
 
 ## Rules
 
